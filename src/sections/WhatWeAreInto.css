@@ -1,0 +1,57 @@
+.what {
+  background: var(--white);
+}
+
+.what__cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 28px;
+  margin-top: 40px;
+}
+
+.what__card {
+  background: var(--white);
+  padding: 32px 28px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.what__card:hover {
+  transform: translate(-3px, -3px);
+  box-shadow: 9px 9px 0 var(--navy);
+}
+
+.what__card-emoji {
+  font-size: 2.5rem;
+  margin-bottom: 16px;
+  line-height: 1;
+}
+
+.what__card-title {
+  font-family: var(--font-display);
+  font-size: 1.6rem;
+  letter-spacing: 0.04em;
+  color: var(--navy);
+  margin-bottom: 12px;
+}
+
+.what__card-body {
+  font-size: 1rem;
+  color: #555;
+  line-height: 1.7;
+}
+
+/* Accent the third card (intersection) differently */
+.what__card:last-child {
+  background: var(--navy);
+  border-color: var(--blue);
+  box-shadow: 6px 6px 0 var(--blue);
+}
+
+.what__card:last-child .what__card-title,
+.what__card:last-child .what__card-body {
+  color: var(--white);
+}
+
+.what__card:last-child:hover {
+  box-shadow: 9px 9px 0 var(--blue);
+}

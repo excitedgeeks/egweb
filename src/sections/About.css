@@ -1,0 +1,48 @@
+.about {
+  background: var(--off-white);
+}
+
+.about__grid {
+  display: grid;
+  grid-template-columns: 120px 1fr;
+  gap: 48px;
+  align-items: start;
+}
+
+.about__badge {
+  background: var(--red);
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  margin-top: 8px;
+  box-shadow: 5px 5px 0 var(--navy);
+  border-color: var(--navy);
+}
+
+.about__badge-text {
+  font-family: var(--font-display);
+  font-size: 4rem;
+  color: var(--white);
+  line-height: 1;
+  letter-spacing: -0.05em;
+}
+
+.about__body2 {
+  margin-top: 16px;
+  font-weight: 600;
+  font-style: italic;
+  color: var(--navy);
+}
+
+@media (max-width: 640px) {
+  .about__grid {
+    grid-template-columns: 1fr;
+  }
+  .about__badge {
+    display: none;
+  }
+}

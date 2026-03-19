@@ -1,0 +1,41 @@
+/* Shared layout utilities */
+.section {
+  padding: 80px 24px;
+}
+
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.section-label {
+  font-family: var(--font-display);
+  font-size: 1rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--red);
+  margin-bottom: 8px;
+}
+
+.section-title {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 5vw, 3rem);
+  letter-spacing: 0.04em;
+  color: var(--navy);
+  margin-bottom: 20px;
+  line-height: 1.1;
+}
+
+.section-body {
+  font-size: 1.1rem;
+  color: #444;
+  max-width: 680px;
+  line-height: 1.75;
+}
+
+/* Comic-book panel border utility */
+.panel {
+  border: 3px solid var(--navy);
+  border-radius: 8px;
+  box-shadow: 6px 6px 0 var(--navy);
+}

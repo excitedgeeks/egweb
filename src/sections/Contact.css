@@ -1,0 +1,40 @@
+.contact {
+  background: var(--off-white);
+}
+
+.contact__inner {
+  text-align: center;
+}
+
+.contact__inner .section-body {
+  margin: 0 auto 40px;
+}
+
+.contact__email {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  background: var(--navy);
+  color: var(--white);
+  font-family: var(--font-display);
+  font-size: clamp(1.2rem, 3vw, 1.8rem);
+  letter-spacing: 0.05em;
+  padding: 20px 40px;
+  border-color: var(--blue);
+  box-shadow: 6px 6px 0 var(--blue);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.contact__email:hover {
+  transform: translate(-3px, -3px);
+  box-shadow: 9px 9px 0 var(--blue);
+}
+
+.contact__email:active {
+  transform: translate(2px, 2px);
+  box-shadow: 3px 3px 0 var(--blue);
+}
+
+.contact__email-icon {
+  font-size: 1.4em;
+}
